@@ -1,0 +1,7 @@
+ID_Empleado,Nombre,Departamento,Fecha_Ingreso,Estado,Fecha_Baja
+EMP001,Ana Lopez,Finanzas,2022-01-15,Activo,
+EMP002,Carlos Ruiz,IT,2021-03-10,Activo,
+EMP003,Laura Gomez,Ventas,2020-05-20,Baja,2023-09-30
+EMP004,Martin Soria,Finanzas,2019-11-01,Activo,
+EMP005,Pedro Martinez,Logistica,2021-08-15,Baja,2023-10-15
+EMP006,Sofia Diaz,Marketing,2022-02-28,Activo,

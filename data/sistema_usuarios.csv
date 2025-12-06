@@ -1,0 +1,7 @@
+ID_Usuario,ID_Empleado,Nombre_Usuario,Rol,Ultimo_Logon,Estado_Sistema
+USR001,EMP001,alopez,Analista,2023-10-25,Activo
+USR002,EMP002,cruiz,Admin,2023-10-26,Activo
+USR003,EMP003,lgomez,Ventas_Manager,2023-10-01,Activo
+USR004,EMP004,msoria,Gerente,2023-10-26,Activo
+USR005,EMP005,pmartinez,Operador,2023-10-14,Inactivo
+USR006,EMP006,sdiaz,Marketing_User,2023-10-20,Activo
