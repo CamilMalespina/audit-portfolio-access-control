@@ -22,4 +22,4 @@ Demostrar habilidades prácticas en:
 Se analizó la consistencia entre la nómina de empleados y los accesos al sistema ERP. Se detectaron fallas en el proceso de "Off-boarding" (Bajas), dejando accesos latentes que representan un riesgo de seguridad para la organización.
 
 ---
-*Proyecto realizado por [Tu Nombre] para demostración de habilidades de Auditoría Junior.*
+*Proyecto realizado por Camil Malespina para demostración de habilidades de Auditoría Junior.*
